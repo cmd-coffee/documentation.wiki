@@ -1,3 +1,8 @@
+### 2019-07-10
+Looks like Zoom responded to the backlash. Kinda. I have a few zoom accounts and I've received no message from them letting me know the importance of updating to the latest - or better still, telling me if I have ever removed the app, I need to click on a link which will launch it so they can click the "uninstall" option... It turns out people care about security. Its a sad place to be where user preferences would take precedence over security issues. Could you imagine a doctor with similar policies? Oh right, bad metaphor. They have a code of ethics, a license that can be suspended, the ability to be sued for malpractice or even get arrested. Zoom just has to write a blog post that sounds like they have taken care of the issue and sweep their lack of response under the rug of user experience. grumble, grumble... someone give me a bone.
+
+Some changes were pushed to production today, including promoCode for posting an order. CLI updates to follow.
+
 ### 2019-07-09
 
 Holy Zoom, WTF??? [This guy is awesome.](https://medium.com/bugbountywriteup/zoom-zero-day-4-million-webcams-maybe-an-rce-just-get-them-to-visit-your-website-ac75c83f4ef5) He should get some kind of commendation. Its a little concerning that crap like this happens and the accountability trail is, well, is anything? We could be doing better. A lot better. I believe the chances people in Zoom were unaware this issue existed before Jonathan pointed it out are minuscule. I think the chances it hasn't been exploited are equally small. 
