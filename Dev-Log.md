@@ -1,3 +1,9 @@
+### 2019-07-09
+
+Holy Zoom, WTF??? [This guy is awesome.](https://medium.com/bugbountywriteup/zoom-zero-day-4-million-webcams-maybe-an-rce-just-get-them-to-visit-your-website-ac75c83f4ef5) He should get some kind of commendation. Its a little concerning that crap like this happens and the accountability trail is, well, is anything? We could be doing better. A lot better. I believe the chances people in Zoom were unaware this issue existed before Jonathan pointed it out are minuscule. I think the chances it hasn't been exploited are equally small. 
+
+On the cmd.coffee side of things, we did some cleanup. Stuff you may not see on your end of things, but I think are going to give you a better experience. We're adding some promotions to the system. That will be in place before next week. We still are invite only, and the promotions are also only going to be shared privately for now. If you are already a customer, ping us at support@cmd.coffee and ask for a promo code. We need to test our discounts out!
+
 ### 2019-07-02
 
 Wow, its July and more than a week since we updated this log. I guess we've been busy! Some changes to the API -- we are now version "0.2" and version information is included in the header response of all calls, so you can tell what version you're dealing with. We'll keep improving this as time goes on... or we'll just switch over to GraphQL and forget about versioning. At least that's what the guy who gave a talk at QCon last week said they were able to do... 
